@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0
+
+Named ad end-card searches check Frame.io renditions and verify the closing shot against source frames for each aspect ratio.
+
 ## 0.7.0
 
 Shared Motion interactive charts, metric switching, data tables and authorized exact-ad image/video previews in MCP Apps. Portable host themes and responsive layout. Visual analytics requests select the display tools.
