@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "creative-strat",
-  "version": "0.7.0",
-  "description": "Frame.io, media search, creative analytics and production operations through Meds Marketing.",
+  "version": "0.8.0",
+  "description": "Find ads, end cards and visual moments across Frame.io aspect ratios, and manage creative analytics and production through Meds Marketing.",
   "author": {
     "name": "Meds Marketing"
   },
