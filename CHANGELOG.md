@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.0
+
+Full-video visual inspection returns timestamped contact sheets with consecutive-frame verification.
+
 ## 0.8.0
 
 Named ad end-card searches check Frame.io renditions and verify the closing shot against source frames for each aspect ratio.
