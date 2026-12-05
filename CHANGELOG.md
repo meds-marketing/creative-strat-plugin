@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.1
+
+Scoped visual searches check the vector library for missing description matches before opening source frames.
+
 ## 0.9.0
 
 Full-video visual inspection returns timestamped contact sheets with consecutive-frame verification.
