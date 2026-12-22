@@ -8,6 +8,10 @@ Endpoint: https://creator.meds-marketing.com/mcp
 
 The plugin is displayed as `Meds Marketing`. Its package, MCP server and workflow skill identifiers remain `creative-strat` so existing installations and Google connections continue to work. The Meds Marketing logo is bundled as `assets/icon.png` and referenced by both listing and composer icon fields in the portable and Codex manifests.
 
+## Verify a Codex connection
+
+From the installed plugin directory run `node scripts/check-connection.mjs`. It starts a temporary Codex client, checks the configured Meds origin, lists tools and calls `cs_get_context`. It reports availability without printing account data. If research credentials expired, run `codex mcp login creative-strat --scopes cs:read` and retry. Refresh the chat’s tool catalog or open a new thread after reconnecting. A healthy connection can still have an older server catalog.
+
 ## ChatGPT web, desktop and mobile
 
 Install the existing meds-marketing workflow from the BlueChew directory. It uses the existing meds-marketing cloud connection at the endpoint above. Workspace approval and each member's OAuth are separate requirements. Mobile availability and embedded UI must be checked in the actual client. This binding does not transfer Google credentials to Codex, Claude or Cursor.

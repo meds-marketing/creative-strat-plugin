@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.11.1
+
+Resolve finished MOD deliveries by month and product. Use the Name Builder filename, verify the live folder and upload only on explicit request. Context requires individual linking and Themes requires organization access.
+
+## 0.11.0
+
+Check authenticated Codex access, distinguish archived ads from live Meta results, and inspect competitor media and destinations without saving ads. Live discovery requires a server advertising both live tools.
+
+## 0.10.0
+
+Load connected Context and Themes workflows, instructions, prompts and embedded views through the existing Meds connection.
+
 ## 0.9.1
 
 Scoped visual searches check the vector library for missing description matches before opening source frames.
