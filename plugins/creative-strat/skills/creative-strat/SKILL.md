@@ -5,6 +5,8 @@ description: Find ads, end cards and all aspect ratios with Meds Frame.io. Use M
 
 # Meds Marketing
 
+For shared projects, use the meds-themes-projects guide through the Meds connection. Check access with cs_themes_read for themes_projects. Only checkpoint approved shared deliverables when project mirroring and writes are enabled. Keep source files local, respect offline requests and verify delivery-status before reporting publication. Never copy personal projects into the organization without explicit approval.
+
 For connected Context or Themes work, call `cs_connected_guidance` with the provider and action `instructions`, then list live `skills` and read the relevant guide by name. Use `prompts` for available prompt names. Only use a connected service within the user’s request and current permissions. For inline views use the original named tool. For other operations use the matching provider catalog and read or write gateway.
 
 For every occurrence or a missed visual, follow find-visual-occurrences and inspect every scoped video through the end. For named ads and end cards, use the find-ad-end-cards workflow. Start with live Frame.io filename discovery, inspect every matching rendition and return its link and verified time range. Local files and memory can identify a lead.

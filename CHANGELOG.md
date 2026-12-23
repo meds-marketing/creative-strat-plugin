@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.11.3
+
+- Document organization sign-in and add the shared Themes projects guide for both plugin variants.
+
 ## 0.11.1
 
 Resolve finished MOD deliveries by month and product. Use the Name Builder filename, verify the live folder and upload only on explicit request. Context requires individual linking and Themes requires organization access.

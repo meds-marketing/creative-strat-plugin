@@ -8,6 +8,14 @@ Endpoint: https://creator.meds-marketing.com/mcp
 
 The plugin is displayed as `Meds Marketing`. Its package, MCP server and workflow skill identifiers remain `creative-strat` so existing installations and Google connections continue to work. The Meds Marketing logo is bundled as `assets/icon.png` and referenced by both listing and composer icon fields in the portable and Codex manifests.
 
+## Organization accounts
+
+Sign in to Meds Marketing with your existing work account. If your organization has connected Themes, use the Meds connection to browse shared projects. Editors can checkpoint approved work when the owner has enabled project mirroring. Generating media can charge the organization owner or a connected provider account.
+
+Where workspace installation is enabled, a designated administrator can [connect a Claude workspace](https://creator.meds-marketing.com/integrations/agent-clients/organization) and assign access to approved roles. Each signed member gets a separate Meds identity on first use. Standalone [Themes organization setup](https://www.themegen.ai/onboarding/organization) is separate.
+
+For local review uploads, install the Themes projects helper and FFmpeg. Hosted clients without local file access can browse project summaries. Keep working files on the device and share only approved deliverables.
+
 ## Verify a Codex connection
 
 From the installed plugin directory run `node scripts/check-connection.mjs`. It starts a temporary Codex client, checks the configured Meds origin, lists tools and calls `cs_get_context`. It reports availability without printing account data. If research credentials expired, run `codex mcp login creative-strat --scopes cs:read` and retry. Refresh the chat’s tool catalog or open a new thread after reconnecting. A healthy connection can still have an older server catalog.
